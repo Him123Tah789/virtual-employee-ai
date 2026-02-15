@@ -1,0 +1,128 @@
+2026-02-16 04:06:45,734 [INFO] worker: Worker initialized with work_dir: /tmp/video-work
+2026-02-16 04:06:45,734 [INFO] worker: Worker starting, listening on steps: ['ingest', 'style-inference', 'script', 'tts', 'align', 'render', 'export', 'qa']
+2026-02-16 04:19:22,143 [INFO] worker: Worker initialized with work_dir: /tmp/video-work
+2026-02-16 04:19:22,144 [INFO] worker: Worker starting, listening on steps: ['ingest', 'style-inference', 'script', 'tts', 'align', 'render', 'export', 'qa']
+2026-02-16 04:19:41,436 [INFO] worker: Worker initialized with work_dir: /tmp/video-work
+2026-02-16 04:19:41,436 [INFO] worker: Worker starting, listening on steps: ['ingest', 'style-inference', 'script', 'tts', 'align', 'render', 'export', 'qa']
+2026-02-16 04:20:18,864 [INFO] worker: Shutdown signal received
+2026-02-16 04:20:19,865 [INFO] worker: Worker stopped
+2026-02-16 04:22:06,185 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:22:06,188 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:22:06,196 [ERROR] worker: [ingest] Job 1d5becfc-b4a1-4fad-9dd1-29580f19554f-ingest failed: 'job_id'
+2026-02-16 04:22:06,202 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:22:06,203 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:22:06,208 [ERROR] worker: [ingest] Job b0537173-7087-4304-be67-467c0d375848-ingest failed: 'job_id'
+2026-02-16 04:22:06,209 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:22:06,211 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:22:06,214 [ERROR] worker: [ingest] Job 385b2b2b-dfc1-4fc1-a3c9-4679dac542dd-ingest failed: 'job_id'
+2026-02-16 04:22:06,216 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:22:06,217 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:22:06,221 [ERROR] worker: [ingest] Job e6bd9781-c3d2-4ad0-aed8-0d435abf4523-ingest failed: 'job_id'
+2026-02-16 04:26:11,409 [INFO] worker: Processing tts for job unknown
+2026-02-16 04:26:11,411 [ERROR] worker: Error processing tts: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 267, in process_tts
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:26:11,414 [ERROR] worker: [tts] Job 1f023e70-6e23-4304-902c-2be7e3ce3c6a-tts failed: 'job_id'
+2026-02-16 04:32:03,714 [INFO] worker: Processing qa for job unknown
+2026-02-16 04:32:03,715 [ERROR] worker: Error processing qa: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 458, in process_qa
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:32:03,717 [ERROR] worker: [qa] Job 4515ae71-c4a3-4191-96ac-a587670bb87b-qa failed: 'job_id'
+2026-02-16 04:34:22,567 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:34:22,569 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:34:22,571 [ERROR] worker: [ingest] Job c9e60141-a246-412c-b05b-d3ad101cce3a-ingest failed: 'job_id'
+2026-02-16 04:37:42,724 [INFO] worker: Processing script for job unknown
+2026-02-16 04:37:42,725 [ERROR] worker: Error processing script: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 222, in process_script
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:37:42,727 [ERROR] worker: [script] Job eb968c31-8867-42df-9281-dcef4f8d045c-script failed: 'job_id'
+2026-02-16 04:42:00,645 [INFO] worker: Processing tts for job unknown
+2026-02-16 04:42:00,648 [ERROR] worker: Error processing tts: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 267, in process_tts
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:42:00,668 [ERROR] worker: [tts] Job b595953a-c64c-40ae-a9d9-be34734d317a-tts failed: 'job_id'
+2026-02-16 04:45:29,992 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:45:29,993 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:45:29,995 [ERROR] worker: [ingest] Job 00adeb26-93a7-46c4-b357-3a9c307e634d-ingest-1771195529989 failed: 'job_id'
+2026-02-16 04:52:58,558 [INFO] worker: Processing tts for job unknown
+2026-02-16 04:52:58,559 [ERROR] worker: Error processing tts: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 267, in process_tts
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:52:58,562 [ERROR] worker: [tts] Job d882505c-3136-43d5-b4d3-4a8422e86191-tts-1771195978556 failed: 'job_id'
+2026-02-16 04:55:42,820 [INFO] worker: Processing ingest for job unknown
+2026-02-16 04:55:42,821 [ERROR] worker: Error processing ingest: Traceback (most recent call last):
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 536, in process_job
+    result = handler(job)
+  File "C:\Users\Faishal\Downloads\virtual-employee-ai\python\worker.py", line 179, in process_ingest
+    job_id = data['job_id']
+             ~~~~^^^^^^^^^^
+KeyError: 'job_id'
+
+2026-02-16 04:55:42,824 [ERROR] worker: [ingest] Job 75d640f3-e71c-408f-a604-648cf00c204e-ingest-1771196142775 failed: 'job_id'
